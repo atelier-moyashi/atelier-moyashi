@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/mycelink-header.svg" alt="MYCELINK TECHNOLOGIES - Independent Developer / Studio" width="100%" />
+</div>
+
 # 🌱 atelier-moyashi
 
 ### Independent Developer / Studio
