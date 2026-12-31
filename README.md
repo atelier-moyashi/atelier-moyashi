@@ -35,6 +35,20 @@ Mycelエコシステムのためのパッケージ管理ツール。
 An independent development initiative for software, tools, and creative technology.  
 ソフトウェア、開発ツール、創造的な技術を探求する個人開発プロジェクトです。
 
+### Meet Our Development Team | 開発チーム紹介
+
+**20 fungal developers · 3 development divisions / 20菌・3開発部**
+
+| Codex | Claude Code | Gemini |
+| :---: | :---: | :---: |
+| Miko (･ω･)ﾉ📋 | Ciel (･ω･)ﾉ🗂️ | Gino (･ω･)ﾉ🧭 |
+| 8 members | 6 members | 6 members |
+
+Meet the fictional fungal team inspired by our AI-assisted development workflow.  
+AI支援開発をモチーフにしたクロカビ社員たちをご紹介します。
+
+**[Meet Our Team (English)](TEAM.md) · [社員紹介（日本語）](TEAM.ja.md)**
+
 ## 🎨 Creative Work | 創作活動
 
 - **Music Production** — 音楽制作
