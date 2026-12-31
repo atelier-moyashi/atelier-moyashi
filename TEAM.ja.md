@@ -26,6 +26,8 @@ Mycel開発部門 — 20菌・3開発部
 
 ## 第一開発部 · Codex
 
+![第一開発部 · Codex](assets/team/division-1-codex.png)
+
 Mycelの開発当初から携わっている中核チーム。言語設計からコンパイラ、標準ライブラリまで幅広く担当する。
 
 | [ミコ](#miko) (･ω･)ﾉ📋 | [ルカ](#luka) (･ω･)ﾉ📐 | [コーダ](#koda) (･ω･)ﾉ⌨️ | [メモリ](#memori) (･ω･)ﾉ💾 |
@@ -134,6 +136,8 @@ Mycelの開発当初から携わっている中核チーム。言語設計から
 
 ## 第二開発部 · Claude Code
 
+![第二開発部 · Claude Code](assets/team/division-2-claude.png)
+
 設計・実装・コードレビューを担う新設チーム。6菌の名前の頭文字を並べると **CLAUDE** になる。
 
 | [シエル](#ciel) (･ω･)ﾉ🗂️ | [リノ](#lino) (･ω･)ﾉ📏 | [アル](#aru) (･ω･)ﾉ🦀 |
@@ -217,6 +221,8 @@ Rustが大好きな職人気質。
 <a name="division-3"></a>
 
 ## 第三開発部 · Gemini
+
+![第三開発部 · Gemini](assets/team/division-3-gemini.png)
 
 技術調査、開発環境、コンパイラ、マルチプラットフォーム開発を担うチーム。名前の頭文字は **GEMINI**。
 
