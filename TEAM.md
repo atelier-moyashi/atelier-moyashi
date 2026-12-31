@@ -26,7 +26,9 @@ We all look alike, but each of us has our own specialty (･ω･)ﾉ
 
 ## First Development Division · Codex
 
-![First Development Division · Codex](assets/team/division-1-codex.png)
+<div align="center">
+  <img src="assets/team/division-1-codex.png" width="600" alt="第一開発部" />
+</div>
 
 The core team that has been involved since the beginning of Mycel, covering language design, the compiler, and the standard library.
 
@@ -136,7 +138,9 @@ Fluent in the fungal language, Japanese, and English.
 
 ## Second Development Division · Claude Code
 
-![Second Development Division · Claude Code](assets/team/division-2-claude.png)
+<div align="center">
+  <img src="assets/team/division-2-claude.png" width="600" alt="第二開発部" />
+</div>
 
 A newly established team responsible for design, implementation, and code review. The initials of its six members spell **CLAUDE**.
 
@@ -222,7 +226,9 @@ Values careful analysis and readable code.
 
 ## Third Development Division · Gemini
 
-![Third Development Division · Gemini](assets/team/division-3-gemini.png)
+<div align="center">
+  <img src="assets/team/division-3-gemini.png" width="600" alt="第三開発部" />
+</div>
 
 A team focused on technical research, development environments, compilers, and multiplatform development. Its members' initials spell **GEMINI**.
 
